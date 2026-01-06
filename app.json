@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "dba9dd50-7207-45d3-bc38-999584dfc742"
+      }
+    },
+    "owner": "sevincmehmetali"
   }
 }
