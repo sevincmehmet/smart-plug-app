@@ -9,6 +9,15 @@
 
 | <img width="300" alt="Dashboard_Dark_Theme" src="https://github.com/user-attachments/assets/1f9505df-2104-4f94-a442-9b921e6798b2" />
  || <img width="300" alt="Dashboard_Light_Theme" src="https://github.com/user-attachments/assets/154c4229-d561-42f4-9485-4b7b41e670fc" /> 
+ || <img width="300" alt="image" src="https://github.com/user-attachments/assets/c222e54f-3d10-488d-9e23-717fc68d6044" />
+ || <img width="300" alt="image" src="https://github.com/user-attachments/assets/c9bbfda9-bd0d-4efe-94cd-1bec7fadf99f" />
+ || <img width="300"  alt="image" src="https://github.com/user-attachments/assets/9546106f-e567-4e87-8ed2-30d78bbd453c" />
+ || <img width="300" alt="image" src="https://github.com/user-attachments/assets/c20b818e-335b-40da-b1f3-72b5a19aeeed" />
+ || <img width="300" alt="image" src="https://github.com/user-attachments/assets/2c59962a-62b1-4079-9452-30fc0664bb0c" />
+ || <img width="300" alt="image" src="https://github.com/user-attachments/assets/a298c8a5-bd05-498e-85d5-ee65aa83c859" />
+/>
+
+
 
 ## 🚀 Öne Çıkan Özellikler
 * [cite_start]**Gerçek Zamanlı İletişim:** MQTT protokolü ile cihaz durumlarını anlık olarak senkronize eder[cite: 49, 50].
