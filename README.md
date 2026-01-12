@@ -1,3 +1,28 @@
+# 🔌 Smart Plug Mobile App (Expo & MQTT)
+
+[cite_start]Bu proje, akıllı prizlerin gerçek zamanlı kontrolü ve enerji takibi için geliştirilmiş, **Expo** tabanlı bir IoT mobil uygulamasıdır[cite: 46, 47]. [cite_start]Düşük gecikmeli veri iletişimi için **MQTT** protokolü entegre edilmiştir[cite: 49, 50].
+
+## 📸 Uygulama Ekran Görüntüleri
+
+| Ana Kontrol Paneli | Cihaz Detayları & Grafik |
+| :---: | :---: |
+
+| <img width="300" alt="Dashboard_Dark_Theme" src="https://github.com/user-attachments/assets/1f9505df-2104-4f94-a442-9b921e6798b2" />
+ || <img width="300" alt="Dashboard_Light_Theme" src="https://github.com/user-attachments/assets/154c4229-d561-42f4-9485-4b7b41e670fc" /> 
+
+## 🚀 Öne Çıkan Özellikler
+* [cite_start]**Gerçek Zamanlı İletişim:** MQTT protokolü ile cihaz durumlarını anlık olarak senkronize eder[cite: 49, 50].
+* [cite_start]**Modern UI/UX:** Kullanıcı dostu ve performans odaklı mobil arayüz tasarımı[cite: 51].
+* [cite_start]**Expo Managed Workflow:** Hızlı ve güvenilir mobil geliştirme süreçleri[cite: 47, 48].
+* [cite_start]**Veri Entegrasyonu:** Backend ve IoT servisleriyle uçtan uca veri akışı yönetimi[cite: 13, 42].
+
+## 🛠 Teknik Stack
+* [cite_start]**Framework:** Expo (React Native Ecosystem) [cite: 47]
+* [cite_start]**Haberleşme:** MQTT Protocol (Real-time IoT Messaging) [cite: 49, 50]
+* [cite_start]**Dil:** TypeScript / JavaScript [cite: 31]
+* [cite_start]**Tasarım:** UI/ UX tamamen bana aittir. [cite: 36, 65]
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
