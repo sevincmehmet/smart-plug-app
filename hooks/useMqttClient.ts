@@ -2,6 +2,11 @@
 import { Client, Message } from "paho-mqtt";
 import { useEffect, useRef, useState } from "react";
 
+// Bağlantı bilgileri .env dosyasından gelir (bkz. .env.example). Koda ya da repoya yazmayın.
+const MQTT_URL = process.env.EXPO_PUBLIC_MQTT_URL ?? "";
+const MQTT_KULLANICI = process.env.EXPO_PUBLIC_MQTT_KULLANICI ?? "";
+const MQTT_SIFRE = process.env.EXPO_PUBLIC_MQTT_SIFRE ?? "";
+
 export const useMqttClient = () => {
   const clientRef = useRef<Client | null>(null);
   const [lastMessage, setLastMessage] = useState<{
@@ -12,10 +17,7 @@ export const useMqttClient = () => {
   useEffect(() => {
     const clientID = `my-smart-home-${Math.random().toString(16).slice(2, 8)}`;
 
-    const client = new Client(
-      "wss://j0630061.ala.us-east-1.emqxsl.com:8084/mqtt",
-      clientID
-    );
+    const client = new Client(MQTT_URL, clientID);
 
     client.onConnectionLost = (responseObject) => {
       if (responseObject.errorCode !== 0) {
@@ -32,8 +34,8 @@ export const useMqttClient = () => {
     };
 
     client.connect({
-      userName: "model1",
-      password: "Mfx616702!",
+      userName: MQTT_KULLANICI,
+      password: MQTT_SIFRE,
       useSSL: true,
       reconnect: true,
       onSuccess: () => {
